@@ -1,0 +1,6 @@
+- [Home](Home)
+- [API reference](API-Reference)
+- [Data sources](Data-Sources)
+- [Privacy](Privacy)
+- [ProxyShield integration](ProxyShield-Integration)
+- [Self hosting](Self-Hosting)
